@@ -762,6 +762,15 @@
   .exp .tl__item--now .tl__org{color:var(--crumpet)}
   .exp .tl__item--now .tl__now{background:var(--wine);color:var(--crumpet)}
 
+  /* ---------- featured + big view badges ---------- */
+  .frame .frame__stat--big{
+    background:var(--honey);color:var(--wine);font-size:14px;font-weight:800;letter-spacing:0;
+    padding:5px 9px;border-radius:8px;box-shadow:0 3px 10px rgba(94,26,18,.28);
+  }
+  .fmt--feat .fmt__h{color:var(--paprika)}
+  @media(min-width:881px){.frame .frame__stat--big{font-size:16px}}
+  @media(min-width:881px){#module .fmt--feat .works{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(16px,1.8vw,26px)}}
+
   /* ---------- desktop only (phones untouched) ---------- */
   .hstrip{display:none}
   @media(min-width:881px){
@@ -975,7 +984,6 @@
         <div class="pop__disc"></div>
         <div class="pop__clip"><img src="assets/kira-cutout.png" alt="Kira Maharani"></div>
       </div>
-      <span class="portrait__cap"><span class="cap">Hi, I'm Kira.</span></span>
     </div>
   </div>
 </header>
@@ -1037,14 +1045,39 @@
     <button class="chip" aria-pressed="false" data-f="tech">Apps &amp; AI</button>
   </div>
 
-    <div class="fmt">
-      <h3 class="fmt__h">Talking head &amp; POV <small>Straight to camera, hook in the first line</small></h3>
+    <div class="fmt fmt--feat">
+      <h3 class="fmt__h">Most watched <small>The pieces past 100K views</small></h3>
       <div class="works">
+      <button class="work" data-cat="edu" data-case="c2">
+        <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/top3-jurusan.jpg" alt="" loading="lazy"><video src="video/top3-jurusan.mp4" poster="video/top3-jurusan.jpg" muted loop playsinline preload="none" data-hover aria-label="Astra AI"></video><span class="frame__stat frame__stat--big">884K views</span><span class="frame__play">Open case</span></div>
+        <h3>Astra AI</h3>
+        <p class="hook">Flipped "hardest majors" into "easiest" and let the comments argue.</p>
+      </button>
       <button class="work" data-cat="edu" data-case="c1">
-        <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/bocoran-tka.jpg" alt="" loading="lazy"><video src="video/bocoran-tka.mp4" poster="video/bocoran-tka.jpg" muted loop playsinline preload="none" data-hover aria-label="Astra AI"></video><span class="frame__stat">504K views</span><span class="frame__play">Open case</span></div>
+        <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/bocoran-tka.jpg" alt="" loading="lazy"><video src="video/bocoran-tka.mp4" poster="video/bocoran-tka.jpg" muted loop playsinline preload="none" data-hover aria-label="Astra AI"></video><span class="frame__stat frame__stat--big">504K views</span><span class="frame__play">Open case</span></div>
         <h3>Astra AI</h3>
         <p class="hook">Rewrote a takedown gimmick so the comments stayed on side.</p>
       </button>
+      <button class="work" data-cat="tech" data-case="c21">
+        <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/picsart-kalkulator.jpg" alt="" loading="lazy"><video src="video/picsart-kalkulator.mp4" poster="video/picsart-kalkulator.jpg" muted loop playsinline preload="none" data-hover aria-label="Picsart"></video><span class="frame__stat frame__stat--big">288.8K views</span><span class="frame__play">Open case</span></div>
+        <h3>Picsart</h3>
+        <p class="hook">The numbers go on a calculator, not in a claim.</p>
+      </button>
+      <button class="work" data-cat="career" data-case="c22">
+        <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/interviewstep-daster.jpg" alt="" loading="lazy"><video src="video/interviewstep-daster.mp4" poster="video/interviewstep-daster.jpg" muted loop playsinline preload="none" data-hover aria-label="InterviewStep.io"></video><span class="frame__stat frame__stat--big">270.1K views</span><span class="frame__play">Open case</span></div>
+        <h3>InterviewStep.io</h3>
+        <p class="hook">Looks like a friend filmed it without asking.</p>
+      </button>
+      <button class="work" data-cat="umkm" data-case="c3">
+        <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/kesalahan-umkm.jpg" alt="" loading="lazy"><video src="video/kesalahan-umkm.mp4" poster="video/kesalahan-umkm.jpg" muted loop playsinline preload="none" data-hover aria-label="Bleam AI"></video><span class="frame__stat frame__stat--big">120K views</span><span class="frame__play">Open case</span></div>
+        <h3>Bleam AI</h3>
+        <p class="hook">Turned a price comparison into a confession.</p>
+      </button>
+      </div>
+    </div>
+    <div class="fmt">
+      <h3 class="fmt__h">Talking head &amp; POV <small>Straight to camera, hook in the first line</small></h3>
+      <div class="works">
       <button class="work" data-cat="career" data-case="c5">
         <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/cium-hrd.jpg" alt="" loading="lazy"><video src="video/cium-hrd.mp4" poster="video/cium-hrd.jpg" muted loop playsinline preload="none" data-hover aria-label="JobStep.io"></video><span class="frame__stat">85K views</span><span class="frame__play">Open case</span></div>
         <h3>JobStep.io</h3>
@@ -1075,16 +1108,16 @@
         <h3>Varenchat</h3>
         <p class="hook">The end-of-day POV everyone has lived.</p>
       </button>
+      <button class="work" data-cat="beauty" data-case="c24">
+        <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/fabs-rontok.jpg" alt="" loading="lazy"><video src="video/fabs-rontok.mp4" poster="video/fabs-rontok.jpg" muted loop playsinline preload="none" data-hover aria-label="Fabs &amp; Co"></video><span class="frame__stat">Live post</span><span class="frame__play">Open case</span></div>
+        <h3>Fabs &amp; Co</h3>
+        <p class="hook">A hard-sell ad that opens on the real problem.</p>
+      </button>
       </div>
     </div>
     <div class="fmt">
       <h3 class="fmt__h">Listicle <small>A ranked list with the product slotted inside it</small></h3>
       <div class="works">
-      <button class="work" data-cat="edu" data-case="c2">
-        <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/top3-jurusan.jpg" alt="" loading="lazy"><video src="video/top3-jurusan.mp4" poster="video/top3-jurusan.jpg" muted loop playsinline preload="none" data-hover aria-label="Astra AI"></video><span class="frame__stat">884K views</span><span class="frame__play">Open case</span></div>
-        <h3>Astra AI</h3>
-        <p class="hook">Flipped "hardest majors" into "easiest" and let the comments argue.</p>
-      </button>
       <button class="work" data-cat="career" data-case="c7">
         <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/jp-top3-it.jpg" alt="" loading="lazy"><video src="video/jp-top3-it.mp4" poster="video/jp-top3-it.jpg" muted loop playsinline preload="none" data-hover aria-label="Joki Proyek"></video><span class="frame__stat">23K views</span><span class="frame__play">Open case</span></div>
         <h3>Joki Proyek</h3>
@@ -1095,11 +1128,6 @@
     <div class="fmt">
       <h3 class="fmt__h">Storytelling <small>A personal story that ends at the product</small></h3>
       <div class="works">
-      <button class="work" data-cat="umkm" data-case="c3">
-        <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/kesalahan-umkm.jpg" alt="" loading="lazy"><video src="video/kesalahan-umkm.mp4" poster="video/kesalahan-umkm.jpg" muted loop playsinline preload="none" data-hover aria-label="Bleam AI"></video><span class="frame__stat">120K views</span><span class="frame__play">Open case</span></div>
-        <h3>Bleam AI</h3>
-        <p class="hook">Turned a price comparison into a confession.</p>
-      </button>
       <button class="work" data-cat="beauty" data-case="c9">
         <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/puretific-price.jpg" alt="" loading="lazy"><video src="video/puretific-price.mp4" poster="video/puretific-price.jpg" muted loop playsinline preload="none" data-hover aria-label="Puretific"></video><span class="frame__stat">First UGC</span><span class="frame__play">Open case</span></div>
         <h3>Puretific</h3>
@@ -1155,9 +1183,28 @@
         <h3>Solvely</h3>
         <p class="hook">Chewing a toy broccoli, until the AI tutor snaps.</p>
       </button>
+      <button class="work" data-cat="tech" data-case="c23">
+        <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/kaleidly-clipper.jpg" alt="" loading="lazy"><video src="video/kaleidly-clipper.mp4" poster="video/kaleidly-clipper.jpg" muted loop playsinline preload="none" data-hover aria-label="Kaleidly"></video><span class="frame__stat">Live post</span><span class="frame__play">Open case</span></div>
+        <h3>Kaleidly</h3>
+        <p class="hook">Opens on what clippers earn, cut the way clippers watch.</p>
+      </button>
       </div>
     </div>
-  <p class="fine" style="margin-top:26px;max-width:72ch;line-height:1.6">The Omongin.id piece is finished and held by the brand, so no figures yet.</p>
+    <div class="fmt">
+      <h3 class="fmt__h">Studio &amp; brand campaign <small>Polished talking head, cut to the brand's standard</small></h3>
+      <div class="works">
+      <button class="work" data-cat="tech" data-case="c25">
+        <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/picsart-mcp-home.jpg" alt="" loading="lazy"><video src="video/picsart-mcp-home.mp4" poster="video/picsart-mcp-home.jpg" muted loop playsinline preload="none" data-hover aria-label="Picsart"></video><span class="frame__stat">Brand campaign</span><span class="frame__play">Open case</span></div>
+        <h3>Picsart</h3>
+        <p class="hook">Opens on how big YouTube Kids gets, then four clean steps.</p>
+      </button>
+      <button class="work" data-cat="tech" data-case="c26">
+        <div class="frame frame--video"><span class="frame__dots"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><img class="frame__poster" src="video/picsart-mcp-views.jpg" alt="" loading="lazy"><video src="video/picsart-mcp-views.mp4" poster="video/picsart-mcp-views.jpg" muted loop playsinline preload="none" data-hover aria-label="Picsart"></video><span class="frame__stat">Brand campaign</span><span class="frame__play">Open case</span></div>
+        <h3>Picsart</h3>
+        <p class="hook">From one prompt to a video ready to upload.</p>
+      </button>
+      </div>
+    </div>
 
   <!-- ===== case studies ===== -->
   <dialog id="c1"><div class="case">
@@ -1251,6 +1298,36 @@
   <dialog id="c20"><div class="case">
     <div class="case__top"><h3>Varenchat: Clocking out</h3><button class="case__close" data-close>Close</button></div>
     <div class="case__media"><video src="video/varenchat-clockout.mp4" poster="video/varenchat-clockout.jpg" controls playsinline preload="none"></video><div><dl><dt>The brief</dt><dd>Opening Varenchat after a hard day at work.</dd><dt>What I made it</dt><dd>A POV of someone getting home completely drained, with Varenchat as the small escape at the end of the day. Shot in English.</dd><dd class="pull">Everyone knows that end-of-day feeling. The product just has to be where it lands.</dd><dt>What I handled</dt><dd>Concept, script, filming, editing.</dd></dl><p class="case__link case__link--none"><span class="fine">Produced for the brand, not published</span></p></div></div>
+  </div></dialog>
+  <dialog id="c21"><div class="case">
+    <div class="case__top"><h3>Picsart: What a YouTube Kids channel can earn</h3><button class="case__close" data-close>Close</button></div>
+    <div class="case__media"><video src="video/picsart-kalkulator.mp4" poster="video/picsart-kalkulator.jpg" controls playsinline preload="none"></video><div><dl><dt>The brief</dt><dd>Show what a YouTube Kids channel built with Picsart AI Playground can earn, then show how to make one.</dd><dt>What I changed</dt><dd>Income claims get flagged on TikTok, so I worked the figures out on a calculator on screen. The viewer sees the maths and draws the conclusion, and the video stays within platform rules.</dd><dt>The hook</dt><dd>A toy knife as a prop, because a strange object in frame buys the first second.</dd><dd class="pull">Show the maths, not the promise.</dd><dt>The tutorial</dt><dd>Straight after the numbers, a cut into how to use AI Playground in Picsart.</dd><dt>What I handled</dt><dd>Concept, script, props, screen recording, filming, editing.</dd></dl><p class="case__link"><a href="https://www.instagram.com/reel/DgnLluqC_p5/" target="_blank" rel="noopener">Watch on Instagram</a></p></div></div>
+    <p class="case__foot fine">288,800 views · Dec 2026</p>
+  </div></dialog>
+  <dialog id="c22"><div class="case">
+    <div class="case__top"><h3>InterviewStep.io: Caught mid-interview</h3><button class="case__close" data-close>Close</button></div>
+    <div class="case__media"><video src="video/interviewstep-daster.mp4" poster="video/interviewstep-daster.jpg" controls playsinline preload="none"></video><div><dl><dt>The brief</dt><dd>Show interviewstep.io as the tool that helps during a job interview.</dd><dt>What I made</dt><dd>A skit that looks like a friend secretly filmed me in an online interview. I wore a daster, the house dress a lot of people really wear below the webcam line, so it reads as real life.</dd><dd class="pull">No product explanation needed. The skit shows how it works.</dd><dt>What I handled</dt><dd>Concept, styling, filming, editing.</dd></dl><p class="case__link"><a href="https://vt.tiktok.com/ZSGhvgNpP/" target="_blank" rel="noopener">Watch on TikTok</a></p></div></div>
+    <p class="case__foot fine">270,100 views · Dec 2026</p>
+  </div></dialog>
+  <dialog id="c23"><div class="case">
+    <div class="case__top"><h3>Kaleidly: What clippers earn</h3><button class="case__close" data-close>Close</button></div>
+    <div class="case__media"><video src="video/kaleidly-clipper.mp4" poster="video/kaleidly-clipper.jpg" controls playsinline preload="none"></video><div><dl><dt>The brief</dt><dd>Promote Kaleidly, an app for clippers.</dd><dt>What I changed</dt><dd>I opened on what clippers in Indonesia actually earn, so the right people lean in before the app appears. Clippers live on heavily edited video, so I cut it the same way to speak their language.</dd><dd class="pull">Talk money first, then hand them the tool.</dd><dt>Where the product sits</dt><dd>It ends on a simple demo of the app that anyone can follow.</dd><dt>What I handled</dt><dd>Brief enhancement, script, filming, editing.</dd></dl><p class="case__link"><a href="https://www.instagram.com/reel/Dgw2jHPJ3Z6/" target="_blank" rel="noopener">Watch on Instagram</a></p></div></div>
+    <p class="case__foot fine">Live post · Dec 2026</p>
+  </div></dialog>
+  <dialog id="c24"><div class="case">
+    <div class="case__top"><h3>Fabs &amp; Co: Hair loss starts inside</h3><button class="case__close" data-close>Close</button></div>
+    <div class="case__media"><video src="video/fabs-rontok.mp4" poster="video/fabs-rontok.jpg" controls playsinline preload="none"></video><div><dl><dt>The brief</dt><dd>A hard-sell ad, posted from my UGC account as a collab with the brand account.</dd><dt>What I made</dt><dd>A soft, feminine edit that goes straight to a problem breastfeeding mums know: hair fall. The point is that it is not the shampoo's fault. It has to be fixed from the inside, and that is where Mister Brewok comes in.</dd><dd class="pull">Name the real cause, and the product stops sounding like an ad.</dd><dt>What I handled</dt><dd>Script, filming, editing.</dd></dl><p class="case__link"><a href="https://www.instagram.com/reel/Dg2FJhkoF-U/" target="_blank" rel="noopener">Watch on Instagram</a></p></div></div>
+    <p class="case__foot fine">Live post · Dec 2026</p>
+  </div></dialog>
+  <dialog id="c25"><div class="case">
+    <div class="case__top"><h3>Picsart MCP x ChatGPT: The market first</h3><button class="case__close" data-close>Close</button></div>
+    <div class="case__media"><video src="video/picsart-mcp-home.mp4" poster="video/picsart-mcp-home.jpg" controls playsinline preload="none"></video><div><dl><dt>The brief</dt><dd>Picsart MCP x ChatGPT: made in the chat, cut like a studio. Picsart asked for a polished talking head with proper wardrobe and a clean edit, to pass their approval.</dd><dt>This version</dt><dd>Opens on how many views YouTube Kids content pulls, then walks through four short steps with on-screen graphics while I stay in a small corner frame: connect, prompt, Picsart, wait. It ends with a video ready to upload.</dd><dd class="pull">Show the size of the prize, then make the steps look easy.</dd><dt>What I handled</dt><dd>Script, wardrobe, filming, editing.</dd></dl><p class="case__link case__link--none"><span class="fine">Made for the Picsart campaign</span></p></div></div>
+    <p class="case__foot fine">Picsart brand campaign · Dec 2026</p>
+  </div></dialog>
+  <dialog id="c26"><div class="case">
+    <div class="case__top"><h3>Picsart MCP x ChatGPT: Prompt to upload</h3><button class="case__close" data-close>Close</button></div>
+    <div class="case__media"><video src="video/picsart-mcp-views.mp4" poster="video/picsart-mcp-views.jpg" controls playsinline preload="none"></video><div><dl><dt>The brief</dt><dd>Picsart MCP x ChatGPT: made in the chat, cut like a studio. Picsart asked for a polished talking head with proper wardrobe and a clean edit, to pass their approval.</dd><dt>This version</dt><dd>Opens on the promise of making YouTube Kids videos from home with nothing but a prompt. The screen walkthrough and my face share the frame, step by step, and it ends on the finished video with its results.</dd><dd class="pull">Same product, different door in: the effort, not the market.</dd><dt>What I handled</dt><dd>Script, wardrobe, filming, editing.</dd></dl><p class="case__link case__link--none"><span class="fine">Made for the Picsart campaign</span></p></div></div>
+    <p class="case__foot fine">Picsart brand campaign · Dec 2026</p>
   </div></dialog>
 </section>
 
